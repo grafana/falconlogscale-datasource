@@ -2,10 +2,10 @@
 import React, { PureComponent } from 'react';
 
 // Components
-import { Select, Stack } from '@grafana/ui';
+import { PluginSignatureBadge, Select, Stack } from '@grafana/ui';
 import { DataSourceInstanceSettings, SelectableValue } from '@grafana/data';
 import { selectors } from '@grafana/e2e-selectors';
-import { isUnsignedPluginSignature, PluginSignatureBadge } from './PluginSignatureBadge';
+import { isUnsignedPluginSignature } from './pluginSignature';
 import { getDataSourceSrv, DataSourceSrv } from '@grafana/runtime';
 
 export interface Props {
